@@ -1,0 +1,10 @@
+Node2D
+GPUParticles2D
+MeshInstance2D
+Camera2D
+RichTextLabel
+Control
+MarginContainer
+TextureRect
+VBoxContainer
+PanelContainer

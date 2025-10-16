@@ -1,0 +1,13 @@
+res://CombatScene.tscn
+res://VFX/master_projectile.gdshader
+res://VFX/decal.gdshader
+res://Cards/SampleCard/SampleCard.tscn
+res://Cards/_Template/card_scene.gd
+res://Cards/Fireball/Fireball.tscn
+res://Cards/Fireball/FireballCard.tscn
+res://Cards/Fireball/fireball_card.gd
+res://ally_unit.gd
+res://enemy.gd
+res://combat_manager.gd
+res://VFX/master_projectile.gd
+res://Cards/Fireball/FireballVFX.tscn
